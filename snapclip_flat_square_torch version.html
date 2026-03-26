@@ -1,0 +1,522 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0a;font-family:'DM Sans',sans-serif;color:#fff}
+.wrap{padding:1.5rem;max-width:920px;margin:0 auto}
+.header{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-bottom:1px solid #1a1a1a;padding-bottom:1rem;margin-bottom:.75rem}
+.brand{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:.06em;color:#ff9500;line-height:1}
+.brand-sub{font-size:10px;letter-spacing:.3em;color:#444;text-transform:uppercase;margin-top:2px}
+.meta{font-size:10px;color:#444;letter-spacing:.1em;text-transform:uppercase;text-align:right;line-height:2}
+.meta span{color:#777;font-weight:500}
+.tagline{font-size:12px;color:#555;line-height:1.7;margin-bottom:1.25rem;max-width:580px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;margin-bottom:2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:2px}
+@media(max-width:580px){.grid3,.grid2{grid-template-columns:1fr}}
+.vc{background:#111;padding:1.25rem}
+.vt{font-family:'DM Mono',monospace;font-size:9px;color:#ff9500;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px}
+.vn{font-size:12px;font-weight:500;color:#ccc;margin-bottom:10px}
+.spec-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-bottom:2px}
+@media(max-width:500px){.spec-strip{grid-template-columns:1fr 1fr}}
+.sc{background:#111;padding:12px 14px}
+.sk{font-family:'DM Mono',monospace;font-size:8px;color:#444;letter-spacing:.15em;text-transform:uppercase;margin-bottom:3px}
+.sv{font-size:12px;color:#999;line-height:1.4}
+.insight{background:#1a1200;border:1px solid #332800;padding:12px 14px}
+.il{font-family:'DM Mono',monospace;font-size:8px;color:#ff9500;letter-spacing:.2em;text-transform:uppercase;margin-bottom:5px}
+.ib{font-size:11px;color:#776040;line-height:1.6}
+.ib strong{color:#cc8800}
+</style>
+
+<div class="wrap">
+<div class="header">
+  <div>
+    <div class="brand">SnapClip Flat</div>
+    <div class="brand-sub">Flat Square Body · Binder Clip Form · SnapLamp Kill-Switch</div>
+  </div>
+  <div class="meta">
+    <div>Revision <span>Draft 2 · Square Body</span></div>
+    <div>Inspired by <span>Binder clip geometry</span></div>
+    <div>Mechanism <span>Clip-closed = beam ON</span></div>
+  </div>
+</div>
+<div class="tagline">Body redesigned from cylindrical torch to flat square card — inspired by the binder clip profile. Sits flush against a shirt pocket or collar. The SnapLamp kill-switch clip mechanism is retained — clip closed onto fabric = light ON, clip open = light OFF.</div>
+
+<!-- ROW 1: THREE MAIN PRODUCT VIEWS -->
+<div class="grid3">
+
+  <!-- FRONT FACE VIEW -->
+  <div class="vc">
+    <div class="vt">View 01</div>
+    <div class="vn">Front face — clipped ON</div>
+    <svg viewBox="0 0 220 310" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="310" fill="#0a0a0a"/>
+
+      <!-- SHIRT POCKET FABRIC CONTEXT -->
+      <rect x="30" y="185" width="160" height="110" rx="3" fill="#161626" stroke="#222236" stroke-width="1"/>
+      <line x1="30" y1="198" x2="190" y2="198" stroke="#1e1e32" stroke-width=".7"/>
+      <line x1="30" y1="211" x2="190" y2="211" stroke="#1e1e32" stroke-width=".6"/>
+      <line x1="30" y1="224" x2="190" y2="224" stroke="#1e1e32" stroke-width=".5"/>
+      <line x1="50" y1="185" x2="50" y2="295" stroke="#1e1e32" stroke-width=".5"/>
+      <line x1="80" y1="185" x2="80" y2="295" stroke="#1e1e32" stroke-width=".5"/>
+      <line x1="110" y1="185" x2="110" y2="295" stroke="#1e1e32" stroke-width=".5"/>
+      <line x1="140" y1="185" x2="140" y2="295" stroke="#1e1e32" stroke-width=".5"/>
+      <line x1="170" y1="185" x2="170" y2="295" stroke="#1e1e32" stroke-width=".5"/>
+      <!-- Pocket edge -->
+      <line x1="30" y1="208" x2="190" y2="208" stroke="#2a2a4a" stroke-width="1.8"/>
+      <text x="110" y="232" text-anchor="middle" fill="#2a2a4a" font-size="8" font-family="DM Mono,monospace" letter-spacing="1.5">POCKET</text>
+
+      <!-- CLIP JAWS (gripping pocket edge — closed = ON) -->
+      <!-- Back jaw (attached to torch body) -->
+      <rect x="68" y="178" width="84" height="36" rx="4" fill="#1e1e1e" stroke="#2a2a2a" stroke-width="1.2"/>
+      <!-- Front jaw (flat, pressing on fabric) -->
+      <rect x="70" y="202" width="80" height="12" rx="3" fill="#2a2a2a" stroke="#3a3a3a" stroke-width="1"/>
+      <!-- Grip teeth on jaw -->
+      <line x1="80" y1="203" x2="80" y2="210" stroke="#444" stroke-width="1"/>
+      <line x1="90" y1="203" x2="90" y2="210" stroke="#444" stroke-width="1"/>
+      <line x1="100" y1="203" x2="100" y2="210" stroke="#444" stroke-width="1"/>
+      <line x1="110" y1="203" x2="110" y2="210" stroke="#444" stroke-width="1"/>
+      <line x1="120" y1="203" x2="120" y2="210" stroke="#444" stroke-width="1"/>
+      <line x1="130" y1="203" x2="130" y2="210" stroke="#444" stroke-width="1"/>
+      <line x1="140" y1="203" x2="140" y2="210" stroke="#444" stroke-width="1"/>
+      <!-- Hinge spring (like binder clip wire loops) -->
+      <!-- Left wire loop -->
+      <path d="M72,180 Q60,178 58,188 Q56,198 68,200" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Right wire loop -->
+      <path d="M148,180 Q160,178 162,188 Q164,198 152,200" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Reed switch ON indicator at hinge -->
+      <circle cx="110" cy="185" r="4" fill="#227722"/>
+      <circle cx="110" cy="185" r="7" fill="#44cc44" opacity=".12"/>
+
+      <!-- FLAT SQUARE TORCH BODY -->
+      <!-- Main body — flat card shape -->
+      <rect x="50" y="42" width="120" height="142" rx="8" fill="#222" stroke="#333" stroke-width="1.5"/>
+      <!-- Surface texture — fine horizontal lines (machined finish) -->
+      <line x1="52" y1="58" x2="168" y2="58" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="68" x2="168" y2="68" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="78" x2="168" y2="78" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="88" x2="168" y2="88" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="98" x2="168" y2="98" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="108" x2="168" y2="108" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="118" x2="168" y2="118" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="128" x2="168" y2="128" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="138" x2="168" y2="138" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="148" x2="168" y2="148" stroke="#1c1c1c" stroke-width="1.2"/>
+      <line x1="52" y1="158" x2="168" y2="158" stroke="#1c1c1c" stroke-width="1.2"/>
+
+      <!-- Corner rounding detail -->
+      <rect x="50" y="42" width="120" height="142" rx="8" fill="none" stroke="#2a2a2a" stroke-width=".8"/>
+
+      <!-- SNAP LEVER ARM (orange — top of body) -->
+      <!-- Lever sits along the top edge, snap-style -->
+      <rect x="80" y="34" width="60" height="14" rx="5" fill="#ff9500" stroke="#cc7000" stroke-width="1.2"/>
+      <text x="110" y="44" text-anchor="middle" fill="#3a2000" font-size="7" font-family="DM Mono,monospace" font-weight="500">SNAP</text>
+      <!-- Pivot dots at each end -->
+      <circle cx="83" cy="41" r="3" fill="#cc7000"/>
+      <circle cx="137" cy="41" r="3" fill="#cc7000"/>
+      <!-- Lever hinge line -->
+      <line x1="83" y1="48" x2="83" y2="56" stroke="#cc7000" stroke-width="1.5"/>
+      <line x1="137" y1="48" x2="137" y2="56" stroke="#cc7000" stroke-width="1.5"/>
+
+      <!-- LED PANEL (square, on front face — top portion) -->
+      <rect x="62" y="55" width="96" height="80" rx="6" fill="#111" stroke="#2a2a2a" stroke-width="1.2"/>
+      <!-- Lens — square with rounded corners, like a square torch head -->
+      <rect x="70" y="62" width="80" height="66" rx="5" fill="#0a0a0a" stroke="#333" stroke-width="1"/>
+      <!-- Lens inner ring -->
+      <rect x="76" y="68" width="68" height="54" rx="4" fill="#111" stroke="#222" stroke-width=".8"/>
+      <!-- LED emitter — square, centered -->
+      <rect x="88" y="78" width="44" height="34" rx="3" fill="#fffde7" stroke="#ccaa00" stroke-width="1.2"/>
+      <rect x="93" y="83" width="34" height="24" rx="2" fill="#fff" opacity=".9"/>
+      <!-- LED glow -->
+      <rect x="84" y="74" width="52" height="42" rx="5" fill="#ffee66" opacity=".1"/>
+      <!-- Light beam rays from square lens -->
+      <line x1="88" y1="62" x2="62" y2="25" stroke="#ffe066" stroke-width="1" opacity=".3"/>
+      <line x1="132" y1="62" x2="158" y2="25" stroke="#ffe066" stroke-width="1" opacity=".3"/>
+      <line x1="110" y1="62" x2="110" y2="18" stroke="#ffe066" stroke-width="1.2" opacity=".4"/>
+      <!-- Beam spread (wide square beam) -->
+      <path d="M82,62 L50,20 L170,20 L138,62 Z" fill="#ffee66" opacity=".05"/>
+
+      <!-- USB-C port (bottom edge, centered) -->
+      <rect x="96" y="176" width="28" height="9" rx="2" fill="#111" stroke="#2a2a2a" stroke-width=".8"/>
+      <rect x="99" y="178" width="22" height="5" rx="1" fill="#1a1a1a"/>
+
+      <!-- Charge indicator LED (bottom right corner) -->
+      <circle cx="158" cy="170" r="4" fill="#227722"/>
+      <circle cx="158" cy="170" r="7" fill="#44cc44" opacity=".1"/>
+
+      <!-- MODE button (tiny, right side) -->
+      <rect x="162" y="100" width="8" height="22" rx="3" fill="#333" stroke="#444" stroke-width=".8"/>
+      <text x="166" y="113" text-anchor="middle" fill="#555" font-size="6" font-family="DM Mono,monospace">M</text>
+
+      <!-- STATUS: ON -->
+      <rect x="62" y="280" width="96" height="20" rx="4" fill="#1a3a1a" stroke="#2a6a2a" stroke-width=".8"/>
+      <circle cx="76" cy="290" r="4" fill="#44cc44"/>
+      <text x="126" y="293" text-anchor="middle" fill="#44cc44" font-size="8" font-family="DM Mono,monospace">CLIP CLOSED · ON</text>
+
+      <!-- CALLOUTS -->
+      <line x1="110" y1="34" x2="110" y2="16" stroke="#ff9500" stroke-width=".8" stroke-dasharray="2,2" opacity=".6"/>
+      <text x="110" y="13" text-anchor="middle" fill="#ff9500" font-size="8" font-family="DM Mono,monospace">snap lever</text>
+      <line x1="50" y1="95" x2="28" y2="88" stroke="#666" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="26" y="86" fill="#666" font-size="8" font-family="DM Mono,monospace" text-anchor="end">flat body</text>
+      <line x1="62" y1="95" x2="28" y2="103" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="26" y="108" fill="#555" font-size="8" font-family="DM Mono,monospace" text-anchor="end">square lens</text>
+      <line x1="56" y1="185" x2="28" y2="192" stroke="#ff9500" stroke-width=".7" stroke-dasharray="2,2" opacity=".6"/>
+      <text x="26" y="196" fill="#ff9500" font-size="8" font-family="DM Mono,monospace" text-anchor="end">snap clip</text>
+      <line x1="60" y1="178" x2="28" y2="172" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="26" y="170" fill="#555" font-size="8" font-family="DM Mono,monospace" text-anchor="end">wire loops</text>
+    </svg>
+  </div>
+
+  <!-- SIDE PROFILE VIEW -->
+  <div class="vc">
+    <div class="vt">View 02</div>
+    <div class="vn">Side profile — thickness & clip depth</div>
+    <svg viewBox="0 0 220 310" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="310" fill="#0a0a0a"/>
+
+      <!-- SIDE PROFILE OF FLAT SQUARE BODY -->
+      <!-- Body (very thin — card-like) -->
+      <rect x="80" y="40" width="32" height="145" rx="6" fill="#222" stroke="#333" stroke-width="1.5"/>
+      <!-- Left face edge detail -->
+      <line x1="82" y1="58" x2="82" y2="178" stroke="#1c1c1c" stroke-width="1"/>
+      <line x1="86" y1="58" x2="86" y2="178" stroke="#1c1c1c" stroke-width="1"/>
+      <!-- Right face (front face with LED) -->
+      <rect x="108" y="44" width="8" height="137" rx="3" fill="#1e1e1e" stroke="#2a2a2a" stroke-width="1"/>
+      <!-- LED glass edge visible -->
+      <rect x="109" y="58" width="6" height="82" rx="2" fill="#111" stroke="#222" stroke-width=".8"/>
+      <!-- LED glow edge -->
+      <rect x="110" y="74" width="5" height="50" rx="1" fill="#fffde7" opacity=".15"/>
+
+      <!-- SNAP LEVER (side view — thin bar on top) -->
+      <rect x="84" y="30" width="28" height="12" rx="4" fill="#ff9500" stroke="#cc7000" stroke-width="1.2"/>
+      <!-- Pivot points visible from side -->
+      <circle cx="86" cy="36" r="3" fill="#cc7000"/>
+      <circle cx="110" cy="36" r="3" fill="#cc7000"/>
+
+      <!-- CLIP (side profile — shows the binder-clip-like form perfectly) -->
+      <!-- Clip back plate (part of body) -->
+      <rect x="72" y="183" width="32" height="46" rx="4" fill="#1e1e1e" stroke="#2a2a2a" stroke-width="1.2"/>
+      <!-- Wire spring loops (side view — circular) -->
+      <circle cx="76" cy="190" r="7" fill="none" stroke="#555" stroke-width="2.2"/>
+      <circle cx="100" cy="190" r="7" fill="none" stroke="#555" stroke-width="2.2"/>
+      <!-- Front jaw (the pressing plate — flat) -->
+      <rect x="72" y="215" width="48" height="12" rx="3" fill="#2a2a2a" stroke="#3a3a3a" stroke-width="1"/>
+      <!-- Gap between jaws showing fabric insertion zone -->
+      <path d="M72,207 L120,207" stroke="#ff9500" stroke-width=".8" stroke-dasharray="2,2" opacity=".4"/>
+      <text x="128" y="210" fill="#ff9500" font-size="7" font-family="DM Mono,monospace">fabric</text>
+      <!-- Reed switch at spring hinge -->
+      <circle cx="88" cy="195" r="4" fill="#1a2a1a" stroke="#2a4a2a" stroke-width=".8"/>
+      <circle cx="88" cy="195" r="2" fill="#44cc44" opacity=".7"/>
+
+      <!-- USB-C port side view -->
+      <rect x="87" y="179" width="8" height="5" rx="1.5" fill="#111" stroke="#2a2a2a" stroke-width=".8"/>
+
+      <!-- DIMENSION ANNOTATIONS -->
+      <!-- Thickness arrow -->
+      <line x1="125" y1="40" x2="125" y2="185" stroke="#333" stroke-width=".8"/>
+      <line x1="121" y1="40" x2="129" y2="40" stroke="#333" stroke-width=".8"/>
+      <line x1="121" y1="185" x2="129" y2="185" stroke="#333" stroke-width=".8"/>
+      <text x="140" y="115" fill="#555" font-size="9" font-family="DM Mono,monospace">65mm</text>
+      <text x="140" y="127" fill="#444" font-size="8" font-family="DM Mono,monospace">height</text>
+
+      <!-- Width arrow (horizontal) -->
+      <line x1="80" y1="260" x2="116" y2="260" stroke="#333" stroke-width=".8"/>
+      <line x1="80" y1="256" x2="80" y2="264" stroke="#333" stroke-width=".8"/>
+      <line x1="116" y1="256" x2="116" y2="264" stroke="#333" stroke-width=".8"/>
+      <text x="98" y="278" text-anchor="middle" fill="#555" font-size="9" font-family="DM Mono,monospace">14mm</text>
+      <text x="98" y="290" text-anchor="middle" fill="#444" font-size="8" font-family="DM Mono,monospace">depth</text>
+
+      <!-- Callouts -->
+      <line x1="112" y1="100" x2="155" y2="88" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="157" y="86" fill="#888" font-size="8" font-family="DM Mono,monospace">lens (edge)</text>
+      <line x1="100" y1="190" x2="155" y2="180" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="157" y="178" fill="#888" font-size="8" font-family="DM Mono,monospace">wire spring</text>
+      <line x1="116" y1="221" x2="155" y2="228" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="157" y="226" fill="#888" font-size="8" font-family="DM Mono,monospace">snap jaw</text>
+      <line x1="93" y1="179" x2="70" y2="168" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="68" y="166" fill="#888" font-size="8" font-family="DM Mono,monospace" text-anchor="end">USB-C</text>
+
+      <!-- Scale comparison -->
+      <text x="110" y="298" text-anchor="middle" fill="#333" font-size="8" font-family="DM Mono,monospace" letter-spacing="1">THINNER THAN A CREDIT CARD STACK</text>
+    </svg>
+  </div>
+
+  <!-- BACK VIEW -->
+  <div class="vc">
+    <div class="vt">View 03</div>
+    <div class="vn">Back face — clip & USB-C</div>
+    <svg viewBox="0 0 220 310" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="310" fill="#0a0a0a"/>
+
+      <!-- BACK FACE OF FLAT SQUARE BODY -->
+      <rect x="50" y="42" width="120" height="142" rx="8" fill="#1e1e1e" stroke="#2a2a2a" stroke-width="1.5"/>
+      <!-- Horizontal texture (back face slightly different finish) -->
+      <line x1="52" y1="62" x2="168" y2="62" stroke="#181818" stroke-width="1"/>
+      <line x1="52" y1="76" x2="168" y2="76" stroke="#181818" stroke-width="1"/>
+      <line x1="52" y1="90" x2="168" y2="90" stroke="#181818" stroke-width="1"/>
+      <line x1="52" y1="104" x2="168" y2="104" stroke="#181818" stroke-width="1"/>
+      <line x1="52" y1="118" x2="168" y2="118" stroke="#181818" stroke-width="1"/>
+      <line x1="52" y1="132" x2="168" y2="132" stroke="#181818" stroke-width="1"/>
+      <line x1="52" y1="146" x2="168" y2="146" stroke="#181818" stroke-width="1"/>
+      <line x1="52" y1="160" x2="168" y2="160" stroke="#181818" stroke-width="1"/>
+
+      <!-- Logo / brand mark on back -->
+      <rect x="78" y="74" width="64" height="56" rx="5" fill="#1a1a1a" stroke="#222" stroke-width=".8"/>
+      <text x="110" y="100" text-anchor="middle" fill="#ff9500" font-size="20" font-family="Bebas Neue,sans-serif" letter-spacing="2" opacity=".5">SC</text>
+      <text x="110" y="114" text-anchor="middle" fill="#333" font-size="7" font-family="DM Mono,monospace" letter-spacing="1">SNAPCLIP</text>
+      <text x="110" y="124" text-anchor="middle" fill="#2a2a2a" font-size="6" font-family="DM Mono,monospace">FLAT · V2</text>
+
+      <!-- USB-C port (bottom centre of back face) -->
+      <rect x="92" y="170" width="36" height="12" rx="3" fill="#111" stroke="#2a2a2a" stroke-width="1"/>
+      <rect x="96" y="172" width="28" height="8" rx="2" fill="#1a1a1a"/>
+      <text x="110" y="178" text-anchor="middle" fill="#333" font-size="6" font-family="DM Mono,monospace">USB-C</text>
+
+      <!-- Mode button (right edge) -->
+      <rect x="162" y="94" width="10" height="30" rx="4" fill="#2a2a2a" stroke="#333" stroke-width="1"/>
+      <text x="167" y="112" text-anchor="middle" fill="#444" font-size="6" font-family="DM Mono,monospace">M</text>
+
+      <!-- CLIP BACK VIEW -->
+      <rect x="62" y="184" width="96" height="44" rx="5" fill="#1e1e1e" stroke="#2a2a2a" stroke-width="1.2"/>
+      <!-- Binder clip wire loops (back view — two loops visible) -->
+      <!-- Left loop -->
+      <path d="M75,186 Q60,180 58,192 Q56,204 72,208" fill="none" stroke="#444" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Right loop -->
+      <path d="M145,186 Q160,180 162,192 Q164,204 148,208" fill="none" stroke="#444" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Reed switch housing (visible on back) -->
+      <rect x="98" y="188" width="24" height="14" rx="3" fill="#111" stroke="#2a2a2a" stroke-width=".8"/>
+      <text x="110" y="198" text-anchor="middle" fill="#333" font-size="6" font-family="DM Mono,monospace">REED SW</text>
+      <!-- Clip back plate grip lines -->
+      <line x1="64" y1="200" x2="156" y2="200" stroke="#282828" stroke-width=".8"/>
+      <line x1="64" y1="210" x2="156" y2="210" stroke="#282828" stroke-width=".8"/>
+      <line x1="64" y1="220" x2="156" y2="220" stroke="#282828" stroke-width=".8"/>
+
+      <!-- Snap lever back view -->
+      <rect x="76" y="32" width="68" height="12" rx="4" fill="#ff9500" stroke="#cc7000" stroke-width="1.2" opacity=".7"/>
+
+      <!-- Charge indicator (bottom right) -->
+      <circle cx="158" cy="170" r="4" fill="#1a3a1a" stroke="#2a6a2a" stroke-width=".8"/>
+      <text x="110" y="294" text-anchor="middle" fill="#333" font-size="8" font-family="DM Mono,monospace" letter-spacing="1">BACK FACE · CLIP + USB-C</text>
+
+      <!-- Callouts -->
+      <line x1="60" y1="194" x2="30" y2="182" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="28" y="180" fill="#888" font-size="8" font-family="DM Mono,monospace" text-anchor="end">wire loop</text>
+      <line x1="98" y1="195" x2="30" y2="200" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="28" y="204" fill="#888" font-size="8" font-family="DM Mono,monospace" text-anchor="end">reed switch</text>
+      <line x1="110" y1="178" x2="170" y2="168" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="172" y="166" fill="#888" font-size="8" font-family="DM Mono,monospace">USB-C</text>
+      <line x1="162" y1="109" x2="192" y2="115" stroke="#555" stroke-width=".7" stroke-dasharray="2,2"/>
+      <text x="194" y="119" fill="#888" font-size="8" font-family="DM Mono,monospace">mode btn</text>
+    </svg>
+  </div>
+</div>
+
+<!-- ROW 2: COMPARISON + MECHANISM -->
+<div class="grid2">
+
+  <!-- BINDER CLIP INSPIRATION vs SNAPCLIP FLAT -->
+  <div class="vc">
+    <div class="vt">View 04 · Design language</div>
+    <div class="vn">Binder clip → SnapClip Flat</div>
+    <svg viewBox="0 0 300 260" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <rect width="300" height="260" fill="#0a0a0a"/>
+
+      <!-- DIVIDER -->
+      <line x1="150" y1="20" x2="150" y2="240" stroke="#1a1a1a" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="75" y="30" text-anchor="middle" fill="#444" font-size="8" font-family="DM Mono,monospace" letter-spacing="1">BINDER CLIP</text>
+      <text x="225" y="30" text-anchor="middle" fill="#ff9500" font-size="8" font-family="DM Mono,monospace" letter-spacing="1">SNAPCLIP FLAT</text>
+
+      <!-- BINDER CLIP ILLUSTRATION (left) -->
+      <!-- Body plate -->
+      <rect x="30" y="50" width="90" height="80" rx="4" fill="#444" stroke="#666" stroke-width="1.5"/>
+      <!-- Front jaw -->
+      <rect x="30" y="118" width="90" height="14" rx="3" fill="#555" stroke="#777" stroke-width="1.2"/>
+      <!-- Wire loops -->
+      <path d="M42,52 Q28,46 26,58 Q24,70 38,72" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+      <path d="M108,52 Q122,46 124,58 Q126,70 112,72" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+      <!-- Hinge line -->
+      <line x1="30" y1="70" x2="120" y2="70" stroke="#555" stroke-width=".8" stroke-dasharray="3,2"/>
+      <text x="75" y="100" text-anchor="middle" fill="#666" font-size="8" font-family="DM Mono,monospace">flat body</text>
+      <text x="75" y="113" text-anchor="middle" fill="#666" font-size="7" font-family="DM Mono,monospace">wire spring loops</text>
+      <!-- Labels -->
+      <text x="75" y="152" text-anchor="middle" fill="#444" font-size="8" font-family="DM Mono,monospace">jaw grip</text>
+      <text x="75" y="162" text-anchor="middle" fill="#444" font-size="7" font-family="DM Mono,monospace">clips onto paper</text>
+
+      <!-- SNAPCLIP FLAT ILLUSTRATION (right — same DNA, torch added) -->
+      <!-- Torch body (same flat proportions as binder clip body) -->
+      <rect x="170" y="50" width="90" height="80" rx="6" fill="#252525" stroke="#3a3a3a" stroke-width="1.5"/>
+      <!-- Square LED on front -->
+      <rect x="182" y="62" width="66" height="56" rx="4" fill="#111" stroke="#2a2a2a" stroke-width="1"/>
+      <rect x="190" y="70" width="50" height="40" rx="3" fill="#fffde7" stroke="#ccaa00" stroke-width="1"/>
+      <rect x="196" y="76" width="38" height="28" rx="2" fill="#fff" opacity=".9"/>
+      <rect x="188" y="68" width="54" height="44" rx="4" fill="#ffee66" opacity=".08"/>
+      <!-- Snap lever (orange) -->
+      <rect x="192" y="38" width="46" height="14" rx="4" fill="#ff9500" stroke="#cc7000" stroke-width="1.2"/>
+      <text x="215" y="48" text-anchor="middle" fill="#3a2000" font-size="7" font-family="DM Mono,monospace">SNAP</text>
+      <!-- Wire loops (same geometry as binder clip) -->
+      <path d="M182,52 Q168,46 166,58 Q164,70 178,72" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M248,52 Q262,46 264,58 Q266,70 252,72" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Front jaw (clip jaw) -->
+      <rect x="170" y="118" width="90" height="14" rx="3" fill="#2a2a2a" stroke="#444" stroke-width="1.2"/>
+      <!-- Grip teeth -->
+      <line x1="180" y1="119" x2="180" y2="129" stroke="#555" stroke-width="1"/>
+      <line x1="192" y1="119" x2="192" y2="129" stroke="#555" stroke-width="1"/>
+      <line x1="204" y1="119" x2="204" y2="129" stroke="#555" stroke-width="1"/>
+      <line x1="216" y1="119" x2="216" y2="129" stroke="#555" stroke-width="1"/>
+      <line x1="228" y1="119" x2="228" y2="129" stroke="#555" stroke-width="1"/>
+      <line x1="240" y1="119" x2="240" y2="129" stroke="#555" stroke-width="1"/>
+      <line x1="252" y1="119" x2="252" y2="129" stroke="#555" stroke-width="1"/>
+      <!-- Reed switch ON glow -->
+      <circle cx="215" cy="62" r="5" fill="#227722" opacity=".8"/>
+      <!-- Light beam -->
+      <line x1="215" y1="50" x2="190" y2="22" stroke="#ffe066" stroke-width="1" opacity=".4"/>
+      <line x1="215" y1="50" x2="215" y2="18" stroke="#ffe066" stroke-width="1.2" opacity=".5"/>
+      <line x1="215" y1="50" x2="240" y2="22" stroke="#ffe066" stroke-width="1" opacity=".4"/>
+      <!-- Labels -->
+      <text x="215" y="152" text-anchor="middle" fill="#ff9500" font-size="8" font-family="DM Mono,monospace">LED + clip + snap</text>
+      <text x="215" y="162" text-anchor="middle" fill="#888" font-size="7" font-family="DM Mono,monospace">clips onto fabric = ON</text>
+
+      <!-- TRANSFER ARROWS -->
+      <line x1="120" y1="90" x2="165" y2="90" stroke="#ff9500" stroke-width="1.5" opacity=".4"/>
+      <polygon points="163,87 163,93 169,90" fill="#ff9500" opacity=".4"/>
+      <text x="142" y="86" text-anchor="middle" fill="#ff9500" font-size="7" font-family="DM Mono,monospace" opacity=".6">+LED</text>
+      <text x="142" y="97" text-anchor="middle" fill="#ff9500" font-size="7" font-family="DM Mono,monospace" opacity=".6">+snap</text>
+
+      <text x="150" y="250" text-anchor="middle" fill="#333" font-size="8" font-family="DM Mono,monospace" letter-spacing="1">SAME FLAT BODY · SAME WIRE LOOPS · SAME JAW CLIP</text>
+    </svg>
+  </div>
+
+  <!-- KILL-SWITCH MECHANISM (flat clip version) -->
+  <div class="vc">
+    <div class="vt">View 05 · Mechanism</div>
+    <div class="vn">Flat clip kill-switch — ON / OFF states</div>
+    <svg viewBox="0 0 300 260" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <rect width="300" height="260" fill="#0a0a0a"/>
+
+      <!-- DIVIDER -->
+      <line x1="150" y1="20" x2="150" y2="240" stroke="#1a1a1a" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="75" y="30" text-anchor="middle" fill="#cc3333" font-size="8" font-family="DM Mono,monospace">CLIP OPEN · OFF</text>
+      <text x="225" y="30" text-anchor="middle" fill="#44cc44" font-size="8" font-family="DM Mono,monospace">CLIP CLOSED · ON</text>
+
+      <!-- === LEFT: OFF STATE === -->
+      <!-- Flat torch body -->
+      <rect x="20" y="48" width="110" height="75" rx="6" fill="#1e1e1e" stroke="#2a2a2a" stroke-width="1.2"/>
+      <!-- Dark LED panel -->
+      <rect x="28" y="55" width="94" height="62" rx="4" fill="#111" stroke="#1e1e1e" stroke-width=".8"/>
+      <rect x="34" y="61" width="82" height="50" rx="3" fill="#0a0a0a" stroke="#181818" stroke-width=".8"/>
+      <!-- Snap lever (down/flat = off override not active) -->
+      <rect x="38" y="37" width="74" height="13" rx="4" fill="#2a2a2a" stroke="#3a3a3a" stroke-width="1"/>
+      <text x="75" y="47" text-anchor="middle" fill="#444" font-size="7" font-family="DM Mono,monospace">SNAP</text>
+
+      <!-- Clip OPEN (jaw swung away) -->
+      <rect x="20" y="123" width="110" height="32" rx="4" fill="#1a1a1a" stroke="#222" stroke-width="1.2"/>
+      <!-- Wire loops (visible) -->
+      <path d="M32,125 Q20,120 19,129 Q18,138 30,140" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+      <path d="M118,125 Q130,120 131,129 Q132,138 120,140" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+      <!-- Front jaw OPEN — angled away -->
+      <rect x="52" y="148" width="80" height="10" rx="3" fill="#252525" stroke="#333" stroke-width="1" transform="rotate(-18,52,148)"/>
+      <!-- Gap showing -->
+      <path d="M22,155 L125,155" stroke="#cc3333" stroke-width=".8" stroke-dasharray="3,2" opacity=".6"/>
+      <!-- Reed switch OPEN -->
+      <rect x="60" y="127" width="30" height="10" rx="2" fill="#1a1a1a" stroke="#222" stroke-width=".8"/>
+      <text x="75" y="135" text-anchor="middle" fill="#333" font-size="6" font-family="DM Mono,monospace">reed sw.</text>
+      <!-- Magnet far away -->
+      <rect x="75" y="155" width="20" height="7" rx="2" fill="#2a1a00" stroke="#444" stroke-width=".8"/>
+      <text x="85" y="161" text-anchor="middle" fill="#553300" font-size="5" font-family="DM Mono,monospace">N</text>
+      <!-- Gap line -->
+      <line x1="75" y1="137" x2="80" y2="155" stroke="#cc3333" stroke-width=".8" stroke-dasharray="2,2" opacity=".6"/>
+      <!-- OFF label -->
+      <rect x="48" y="178" width="54" height="14" rx="3" fill="#2a1a1a" stroke="#5a2a2a" stroke-width=".8"/>
+      <circle cx="58" cy="185" r="3.5" fill="#cc3333"/>
+      <text x="83" y="188" text-anchor="middle" fill="#cc3333" font-size="7" font-family="DM Mono,monospace">NO BEAM</text>
+
+      <!-- === RIGHT: ON STATE === -->
+      <!-- Flat torch body ON -->
+      <rect x="170" y="48" width="110" height="75" rx="6" fill="#252525" stroke="#3a3a3a" stroke-width="1.2"/>
+      <!-- Square LED ON -->
+      <rect x="178" y="55" width="94" height="62" rx="4" fill="#111" stroke="#2a2a2a" stroke-width=".8"/>
+      <rect x="184" y="61" width="82" height="50" rx="3" fill="#fffde7" stroke="#ccaa00" stroke-width="1"/>
+      <rect x="190" y="67" width="70" height="38" rx="2" fill="#fff" opacity=".9"/>
+      <rect x="182" y="59" width="86" height="54" rx="4" fill="#ffee66" opacity=".08"/>
+      <!-- Light beam top -->
+      <line x1="225" y1="48" x2="195" y2="22" stroke="#ffe066" stroke-width="1" opacity=".4"/>
+      <line x1="225" y1="48" x2="225" y2="18" stroke="#ffe066" stroke-width="1.5" opacity=".5"/>
+      <line x1="225" y1="48" x2="255" y2="22" stroke="#ffe066" stroke-width="1" opacity=".4"/>
+      <!-- Snap lever raised -->
+      <rect x="188" y="37" width="74" height="13" rx="4" fill="#ff9500" stroke="#cc7000" stroke-width="1"/>
+      <text x="225" y="47" text-anchor="middle" fill="#3a2000" font-size="7" font-family="DM Mono,monospace">SNAP</text>
+
+      <!-- Clip CLOSED -->
+      <rect x="170" y="123" width="110" height="32" rx="4" fill="#2a2a2a" stroke="#333" stroke-width="1.2"/>
+      <!-- Wire loops -->
+      <path d="M182,125 Q170,120 169,129 Q168,138 180,140" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round"/>
+      <path d="M268,125 Q280,120 281,129 Q282,138 270,140" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round"/>
+      <!-- Front jaw CLOSED / aligned -->
+      <rect x="170" y="152" width="110" height="10" rx="3" fill="#333" stroke="#444" stroke-width="1"/>
+      <!-- Grip teeth -->
+      <line x1="182" y1="153" x2="182" y2="160" stroke="#555" stroke-width="1"/>
+      <line x1="196" y1="153" x2="196" y2="160" stroke="#555" stroke-width="1"/>
+      <line x1="210" y1="153" x2="210" y2="160" stroke="#555" stroke-width="1"/>
+      <line x1="224" y1="153" x2="224" y2="160" stroke="#555" stroke-width="1"/>
+      <line x1="238" y1="153" x2="238" y2="160" stroke="#555" stroke-width="1"/>
+      <line x1="252" y1="153" x2="252" y2="160" stroke="#555" stroke-width="1"/>
+      <line x1="266" y1="153" x2="266" y2="160" stroke="#555" stroke-width="1"/>
+      <!-- Reed switch CLOSED — magnet touching -->
+      <rect x="207" y="127" width="36" height="10" rx="2" fill="#1a2a1a" stroke="#2a5a2a" stroke-width=".8"/>
+      <text x="225" y="135" text-anchor="middle" fill="#44cc44" font-size="6" font-family="DM Mono,monospace">reed sw.</text>
+      <!-- Magnet aligned -->
+      <rect x="209" y="137" width="32" height="7" rx="2" fill="#2a1a00" stroke="#cc7700" stroke-width="1"/>
+      <text x="225" y="143" text-anchor="middle" fill="#ff9500" font-size="5" font-family="DM Mono,monospace">MAGNET · N</text>
+      <!-- ON glow at reed switch -->
+      <circle cx="225" cy="131" r="6" fill="#44cc44" opacity=".1"/>
+      <!-- ON label -->
+      <rect x="198" y="178" width="54" height="14" rx="3" fill="#1a3a1a" stroke="#2a6a2a" stroke-width=".8"/>
+      <circle cx="208" cy="185" r="3.5" fill="#44cc44"/>
+      <text x="233" y="188" text-anchor="middle" fill="#44cc44" font-size="7" font-family="DM Mono,monospace">BEAM ON</text>
+
+      <text x="150" y="242" text-anchor="middle" fill="#333" font-size="7" font-family="DM Mono,monospace" letter-spacing="1">ZERO BUTTONS · FLAT JAW POSITION = POWER STATE</text>
+    </svg>
+  </div>
+</div>
+
+<!-- SPEC STRIP -->
+<div class="spec-strip">
+  <div class="sc">
+    <div class="sk">Body dimensions</div>
+    <div class="sv">65 × 52 × 14mm<br/>flat card profile</div>
+  </div>
+  <div class="sc">
+    <div class="sk">LED</div>
+    <div class="sv">Square 40×30mm<br/>Cree XHP35 · 600lm</div>
+  </div>
+  <div class="sc">
+    <div class="sk">Kill switch</div>
+    <div class="sv">Reed sw. + N52<br/>magnet in jaw</div>
+  </div>
+  <div class="sc">
+    <div class="sk">Clip form</div>
+    <div class="sv">Binder clip DNA<br/>wire loop springs</div>
+  </div>
+  <div class="sc">
+    <div class="sk">Battery</div>
+    <div class="sv">Li-Po flat cell<br/>USB-C · 5V/2A</div>
+  </div>
+  <div class="sc">
+    <div class="sk">Weight</div>
+    <div class="sv">~38g assembled<br/>shirt-pocket safe</div>
+  </div>
+  <div class="sc">
+    <div class="sk">Beam shape</div>
+    <div class="sv">Square flood<br/>adjustable focus</div>
+  </div>
+  <div class="sc">
+    <div class="sk">IP rating</div>
+    <div class="sv">IP54<br/>splash proof</div>
+  </div>
+</div>
+
+<!-- INSIGHT -->
+<div class="insight">
+  <div class="il">Design insight · flat square body</div>
+  <div class="ib">Switching from a cylinder to a <strong>flat square card body</strong> — directly inspired by the binder clip profile — unlocks three things at once. It sits <strong>flush against the chest</strong> instead of protruding outward. The flat face gives the LED a <strong>wider square beam footprint</strong> instead of a round spot. And the <strong>binder clip wire-loop spring geometry transfers directly</strong> — same two wire loops, same hinge, same jaw — just now the flat body IS the clip plate. The SnapLamp kill-switch is unchanged: jaw closed onto fabric = magnet aligns with reed switch = beam ON. The whole product is now a single design language from front to back.</div>
+</div>
+
+</div>
